@@ -1,3 +1,5 @@
+
+
 # bardapi
 
 <p>
@@ -50,7 +52,7 @@ Go to https://bard.google.com/
 - Press F12 to open the developer console
 - Application > Cookies > `https://bard.google.com` > `__Secure-1PSID` > Copy the cookie value
 
-Create a `.env` file where `BARD_TOKEN` is the value you copied from the cookie.
+Create a `.env` file where `TOKEN` is the value you copied from the cookie.
 
 ```env
 TOKEN="BARD_TOKEN"
